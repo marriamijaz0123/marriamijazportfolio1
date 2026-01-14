@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marriam Ijaz | Data Scientist & Full-Stack Web Developer</title>
+    <meta name="description"
+        content="Portfolio of Marriam Ijaz, a Data Scientist, Full-Stack Web Developer, and University Instructor specializing in machine learning, web solutions, and academic research.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Using CDN for some icons if needed, but I'll use standard SVG/CSS for most -->
+</head>
+
+<body>
+    <header id="header">
+        <nav class="container">
+            <div class="logo">MI<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#data">Data Science</a></li>
+                <li><a href="#thesis">Thesis</a></li>
+                <li><a href="#contact" class="btn-small">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text animate-up">
+                    <h1 class="name">Marriam Ijaz</h1>
+                    <h2 class="title">Data Scientist | Full-Stack Web Developer | University Instructor</h2>
+                    <p class="tagline">Transforming data into insights and ideas into scalable web solutions.</p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-visual animate-fade">
+                    <!-- Dynamic Shape or Profile Image Placeholder -->
+                    <div class="visual-blob"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about section-padding secondary-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">About Me</span>
+                    <h2 class="section-title">Professional Background</h2>
+                </div>
+                <div class="about-content animate-up">
+                    <p class="highlight-text">
+                        I am a versatile and results-driven professional with a strong foundation in Data Science and
+                        Full Stack Web Development, holding a Master’s degree in Computer Science.
+                    </p>
+                    <p class="highlight-text">
+                        My expertise spans Python, R, SQL, JavaScript, and PHP, with hands-on experience in machine
+                        learning, deep learning, data mining, and data visualization using tools such as Matplotlib and
+                        Tableau. I have delivered projects involving regression, classification, sentiment analysis, and
+                        text summarization, combining analytical depth with clean, production-ready implementation.
+                    </p>
+                    <p class="highlight-text">
+                        I focus on building practical, scalable, and maintainable solutions that translate complex data
+                        and business requirements into reliable applications, dashboards, and web systems designed for
+                        real-world use.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Expertise</span>
+                    <h2 class="section-title">Skills & Technologies</h2>
+                </div>
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="skill-card animate-up">
+                        <div class="skill-icon"><i class="fas fa-code"></i></div>
+                        <h3>Frontend Development</h3>
+                        <ul>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>Bootstrap</li>
+                        </ul>
+                    </div>
+                    <!-- Backend -->
+                    <div class="skill-card animate-up">
+                        <div class="skill-icon"><i class="fas fa-server"></i></div>
+                        <h3>Backend Development</h3>
+                        <ul>
+                            <li>Node.js</li>
+                            <li>Express.js</li>
+                            <li>RESTful APIs</li>
+                            <li>PHP</li>
+                        </ul>
+                    </div>
+                    <!-- Databases -->
+                    <div class="skill-card animate-up">
+                        <div class="skill-icon"><i class="fas fa-database"></i></div>
+                        <h3>Databases</h3>
+                        <ul>
+                            <li>MongoDB</li>
+                            <li>MySQL</li>
+                            <li>SQLite</li>
+                        </ul>
+                    </div>
+                    <!-- Programming & Tools -->
+                    <div class="skill-card animate-up">
+                        <div class="skill-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Programming & Tools</h3>
+                        <ul>
+                            <li>Python, R, SQL</li>
+                            <li>Git, GitHub</li>
+                            <li>VS Code</li>
+                        </ul>
+                    </div>
+                    <!-- Data Science -->
+                    <div class="skill-card animate-up">
+                        <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>Data Science & Analytics</h3>
+                        <ul>
+                            <li>Data Mining & Cleaning</li>
+                            <li>Statistical Analysis</li>
+                            <li>Machine Learning</li>
+                            <li>Deep Learning</li>
+                        </ul>
+                    </div>
+                    <!-- Data Visualization -->
+                    <div class="skill-card animate-up">
+                        <div class="skill-icon"><i class="fas fa-eye"></i></div>
+                        <h3>Data Visualization & BI</h3>
+                        <ul>
+                            <li>Excel, Google Sheets</li>
+                            <li>Matplotlib</li>
+                            <li>Tableau</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Web Projects Section -->
+        <section id="projects" class="projects section-padding secondary-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Portfolio</span>
+                    <h2 class="section-title">Featured Web Projects</h2>
+                </div>
+                <div class="project-grid">
+                    <!-- Project 1: Shoe Store -->
+                    <div class="project-card animate-up">
+                        <div class="project-img">
+                            <img src="shoe_store_thumbnail.png" alt="Shoe Store E-Commerce">
+                            <div class="project-overlay">
+                                <a href="https://newshoestore.lovestoblog.com/?i=1" target="_blank" class="btn-icon"><i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/Meryum/SHOESTORE/" target="_blank" class="btn-icon"><i
+                                        class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>🛒 Shoe Store – E-Commerce Website</h3>
+                            <p>A full-stack e-commerce web application featuring product management, shopping cart
+                                functionality, checkout simulation, and admin-controlled inventory.</p>
+                            <div class="tech-stack">
+                                <span>PHP</span>
+                                <span>SQLite</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://newshoestore.lovestoblog.com/?i=1" target="_blank">Live Demo</a>
+                                <a href="https://github.com/Meryum/SHOESTORE/" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Gourmet Cooking Blog -->
+                    <div class="project-card animate-up">
+                        <div class="project-img">
+                            <img src="cooking_blog_thumbnail.png" alt="Gourmet Cooking Blog">
+                            <div class="project-overlay">
+                                <a href="https://quickandtastymeals.lovestoblog.com/" target="_blank"
+                                    class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/Meryum/gourmet-cooking-blog" target="_blank"
+                                    class="btn-icon"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>🍳 Gourmet Cooking Blog</h3>
+                            <p>A dynamic cooking blog platform allowing users to browse recipes, read detailed cooking
+                                instructions, and explore curated food content.</p>
+                            <div class="tech-stack">
+                                <span>PHP</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://quickandtastymeals.lovestoblog.com/" target="_blank">Live Demo</a>
+                                <a href="https://github.com/Meryum/gourmet-cooking-blog" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Data Analysis Projects -->
+        <section id="data" class="data-projects section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Insights</span>
+                    <h2 class="section-title">Data Analysis Projects</h2>
+                </div>
+                <div class="data-grid">
+                    <!-- Sales Analysis -->
+                    <div class="data-card animate-up">
+                        <div class="data-img-container">
+                            <img src="data_analysis_Sales.png" alt="Sales Analysis Dashboard">
+                        </div>
+                        <div class="data-info">
+                            <h3>Sales Analysis – Value Inc.</h3>
+                            <a href="https://public.tableau.com/app/profile/marriam.ijaz/viz/ValueIncSalesAnalysis_16646549535200/Dashboard16"
+                                target="_blank" class="btn-text">View Tableau Dashboard <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Blue Bank -->
+                    <div class="data-card animate-up">
+                        <div class="data-img-container">
+                            <img src="data_analysis_blue.png" alt="Blue Bank Loan Analysis Dashboard">
+                        </div>
+                        <div class="data-info">
+                            <h3>Blue Bank Loan Analysis</h3>
+                            <a href="https://public.tableau.com/app/profile/marriam.ijaz/viz/Blue_Bank_Loan_Analysis/BlueBankLoanDashboard"
+                                target="_blank" class="btn-text">View Tableau Dashboard <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- BlogMe -->
+                    <div class="data-card animate-up">
+                        <div class="data-img-container">
+                            <img src="data_analysis_Blogme.png" alt="BlogMe Sentiment Analysis Dashboard">
+                        </div>
+                        <div class="data-info">
+                            <h3>BlogMe Sentiment & Keyword Analysis</h3>
+                            <a href="https://public.tableau.com/app/profile/marriam.ijaz/viz/BlogMe_Sentiment_Analysis/BlogMeNewsDashboard"
+                                target="_blank" class="btn-text">View Tableau Dashboard <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Thesis Section -->
+        <section id="thesis" class="thesis section-padding secondary-bg">
+            <div class="container">
+                <div class="thesis-content animate-up">
+                    <div class="thesis-header">
+                        <span class="subtitle">Master's Thesis</span>
+                        <h2 class="section-title">Breast Cancer Detection</h2>
+                    </div>
+                    <div class="thesis-body">
+                        <div class="thesis-text">
+                            <h3>Title: Breast Cancer Detection by Using Weighted Average Ensembles</h3>
+                            <p class="advisor">Advisor: Dr. Abdur Rehman</p>
+                            <p class="description">
+                                Investigated ensemble machine learning and deep learning techniques to improve
+                                diagnostic accuracy in breast cancer detection.
+                            </p>
+                            <a href="https://github.com/Meryum/BreastCancerExperiments" target="_blank"
+                                class="btn btn-primary">View Thesis Repository</a>
+                        </div>
+                        <div class="thesis-img">
+                            <img src="thesis_thumbnail.png" alt="Thesis Visualization">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Skills Mixed -->
+        <section class="education-skills section-padding">
+            <div class="container divider-grid">
+                <!-- Education -->
+                <div class="education animate-up">
+                    <h2 class="section-title">Education</h2>
+                    <div class="edu-item">
+                        <h3>MS in Computer Science</h3>
+                        <p>Specializing in Data Science & Machine Learning</p>
+                    </div>
+                    <div class="edu-item">
+                        <h3>Bachelor’s in Computer Science</h3>
+                        <p>Faculty of IT & Computer Science</p>
+                    </div>
+                </div>
+                <!-- Soft Skills & Languages -->
+                <div class="additional-info">
+                    <div class="soft-skills animate-up">
+                        <h2 class="section-title">Soft Skills</h2>
+                        <div class="badge-container">
+                            <span class="badge">Critical Thinking</span>
+                            <span class="badge">Communication</span>
+                            <span class="badge">Teamwork & Collaboration</span>
+                            <span class="badge">Research</span>
+                            <span class="badge">Time Management</span>
+                        </div>
+                    </div>
+                    <div class="languages animate-up">
+                        <h2 class="section-title">Languages</h2>
+                        <div class="lang-list">
+                            <div class="lang-item">
+                                <span>English</span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="lang-item">
+                                <span>Urdu</span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 100%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding secondary-bg">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <p>Open to collaborations and professional opportunities.</p>
+                </div>
+                <div class="contact-links">
+                    <a href="tel:+923006221573" class="contact-item animate-up">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <span>+92 300 6221573</span>
+                    </a>
+                    <a href="mailto:marriamijaz123@gmail.com" class="contact-item animate-up">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <span>marriamijaz123@gmail.com</span>
+                    </a>
+                    <div class="contact-item animate-up">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <span>Punjab, Pakistan</span>
+                    </div>
+                    <a href="https://www.linkedin.com/in/marriamijaz/" target="_blank" class="contact-item animate-up">
+                        <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                        <span>LinkedIn Profile</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">MI<span>.</span></div>
+                <p>&copy; 2024 Marriam Ijaz. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/Meryum/" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/marriamijaz/" target="_blank"><i
+                            class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
